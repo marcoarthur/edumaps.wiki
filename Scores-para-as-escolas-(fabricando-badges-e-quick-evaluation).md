@@ -21,8 +21,8 @@ score = \frac{\sum w_i x_i}{\sum w_i}
 
 Onde:
 
-- \(x_i \in \{0,1\}\)
-- \(w_i\) representa a importância/peso da variável
+- $\(x_i \in \{0,1\}\)$
+- $\(w_i\)$ representa a importância/peso da variável
 
 ---
 
